@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Youssef Rajab | مطور مواقع</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:sans-serif;background:#f4f9ff;color:#111;overflow-x:hidden}
+a{text-decoration:none}section{padding:60px 20px}.wrap{max-width:1100px;margin:auto}
+.tag{background:#dbeafe;color:#0077ff;padding:8px 20px;border-radius:30px;font-weight:bold;display:inline-block}
+.btn{background:#0077ff;color:#fff;padding:13px 26px;border-radius:12px;font-weight:bold;display:inline-block}
+.btn.white{background:#fff;color:#222;border:1px solid #ddd}
+.ready{background:linear-gradient(90deg,#00c853,#22e07a);color:#fff;padding:10px 28px;border-radius:30px;font-weight:bold;box-shadow:0 8px 25px #00c85366;display:inline-block}
+nav{position:sticky;top:0;z-index:99;direction:ltr;background:#ffffffee;backdrop-filter:blur(10px);padding:14px 5%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 5px 20px #0001}
+.logo{font-size:24px;font-weight:bold;line-height:1.1}.logo span{color:#0077ff}
+.logo .code{background:#eaf4ff;border:2px solid #0077ff;border-radius:10px;padding:6px 8px;font-size:17px}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;direction:rtl}
+nav ul a{color:#222;font-weight:bold}nav ul a:hover,nav .active{color:#0077ff}
+nav .active{border-bottom:3px solid #0077ff;padding-bottom:6px}
+.menu{display:none;font-size:28px;cursor:pointer}
+.hero2{background:radial-gradient(circle at 85% 20%,#bfdbfe,transparent 35%),radial-gradient(circle at 10% 80%,#dbeafe,transparent 40%),linear-gradient(180deg,#eaf4ff,#fff);padding:35px 20px 50px;overflow:hidden}
+.hero-grid{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.hero-text{width:55%}
+.hero-text h1{font-size:96px;line-height:1;letter-spacing:-2px;margin:18px 0 10px;direction:ltr;text-align:left}
+.hero-text h1 sup{color:#0077ff;font-size:34px}
+.hero-text h1 span{color:#0077ff;text-decoration:underline;text-decoration-thickness:5px;text-underline-offset:10px}
+.hero-text p{font-size:25px;line-height:1.7}
+.hero-text p span{color:#0077ff;font-weight:bold;text-decoration:underline}
+.stat{margin-top:28px;border-right:2px solid #cbd5e1;padding-right:18px}
+.stat b{font-size:30px;display:block}.stat small{color:#475569}
+.photo-box{position:relative;width:45%;text-align:center;flex-shrink:0}
+.rings{position:absolute;inset:0;border:45px solid #93c5fd55;border-radius:50%;animation:spin 30s linear infinite}
+.rings:before{content:"";position:absolute;inset:-70px;border:3px dashed #0077ff66;border-radius:50%}
+.photo-box img{width:92%;position:relative;animation:float 3s ease-in-out infinite;filter:drop-shadow(0 25px 25px #0077ff33)}
+.mini{position:absolute;bottom:12%;right:-5px;background:#fff;padding:18px 24px;border-radius:16px;box-shadow:0 10px 30px #0002;text-align:center;font-size:30px;transform:rotate(-6deg);animation:float 3s ease-in-out infinite reverse;z-index:2}
+.mini b,.mini small{display:block}.mini b{font-size:17px}.mini small{font-size:13px;color:#64748b}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tools-bar{max-width:1100px;margin:35px auto;background:#ffffffdd;border-radius:18px;padding:16px;text-align:center;box-shadow:0 8px 25px #0077ff14}
+.tools-bar span{border:1px solid #dbeafe;color:#0077ff;padding:7px 14px;border-radius:9px;margin:4px;font-weight:bold;display:inline-block}
+.wa-banner{background:linear-gradient(90deg,#0090ff,#0047c7);color:#fff;border-radius:28px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+.wa-banner h3{font-size:44px;margin:0;line-height:1.3}.wa-banner p{line-height:1.9}
+.wa-banner a{background:#22c55e;color:#fff;padding:15px 36px;border-radius:14px;font-weight:bold;font-size:19px;display:inline-block}
+.laptop{background:#fff;color:#111;border-radius:16px;padding:32px 42px;font-size:42px;text-align:center;animation:float 3s ease-in-out infinite}
+.laptop b,.laptop small{display:block}.laptop b{font-size:27px;direction:ltr}.laptop b span{color:#0077ff}.laptop small{font-size:14px;color:#0077ff}
+.center{text-align:center}.center h2{font-size:48px;margin:15px 0 5px}.center h2 span{color:#0077ff}
+.sub{color:#475569;font-size:18px;line-height:1.9}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:35px}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px #0077ff14;transition:.3s;border:1px solid #dbeafe}
+.card:hover{transform:translateY(-10px)}
+.browser{background:#f1f5f9;padding:9px 14px;display:flex;gap:6px;direction:ltr;align-items:center}
+.browser i{width:10px;height:10px;border-radius:50%;background:#cbd5e1}.browser small{margin:auto;color:#64748b}
+.card img{width:100%;height:190px;object-fit:cover}
+.body{padding:22px}.body h3{margin:0;font-size:23px}.body small{color:#0077ff;font-weight:bold}
+.body p{color:#475569;line-height:1.9}
+.badge{color:#fff;padding:5px 14px;border-radius:20px;font-size:13px;font-weight:bold;display:inline-block;margin:10px 0}
+.purple{background:#7c3aed}.orange{background:#f97316}.green{background:#00a651}
+.tech span{background:#eaf4ff;color:#0077ff;padding:5px 10px;border-radius:8px;font-size:12px;font-weight:bold;margin:5px 0 0 4px;display:inline-block}
+.order{color:#0077ff;font-weight:bold;display:inline-block;margin-top:16px}
+.icon{width:70px;height:70px;border-radius:18px;background:linear-gradient(135deg,#0090ff,#0057d9);color:#fff;font-size:32px;display:grid;place-items:center}
+.card ul{list-style:none;padding:0;line-height:2.2}.card li:before{content:"✓ ";color:#0077ff;font-weight:bold}
+.cta{background:linear-gradient(90deg,#0057d9,#0090ff);color:#fff;border-radius:24px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:40px;text-align:right}
+.cta h3{font-size:32px;margin:0}.cta a{background:#fff;color:#0077ff;padding:13px 30px;border-radius:30px;font-weight:bold;white-space:nowrap}
+.faq-item{max-width:950px;margin:14px auto;background:#fff;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;box-shadow:0 5px 20px #0001;text-align:right}
+.faq-item button{width:100%;background:none;border:none;padding:20px 24px;font-size:19px;font-weight:bold;display:flex;justify-content:space-between;cursor:pointer;font-family:sans-serif;text-align:right}
+.faq-item button i{width:30px;height:30px;border:2px solid #0077ff;color:#0077ff;border-radius:50%;display:grid;place-items:center;font-style:normal;flex-shrink:0}
+.answer{max-height:0;overflow:hidden;transition:.3s}.answer p{padding:0 24px 20px;color:#475569;line-height:1.9;margin:0}
+.faq-item.active{background:#eff6ff;border-color:#0077ff}.faq-item.active .answer{max-height:200px}
+.timeline{position:relative;max-width:1000px;margin:45px auto;text-align:right}
+.timeline:before{content:"";position:absolute;top:0;bottom:0;left:50%;width:3px;background:linear-gradient(#0077ff,#93c5fd)}
+.item{width:50%;padding:0 45px 30px;position:relative}
+.item.right{margin-left:auto}.item.left{margin-right:auto}
+.dot{position:absolute;top:5px;width:52px;height:52px;background:#0077ff;color:#fff;border-radius:14px;display:grid;place-items:center;font-size:22px;z-index:1}
+.right .dot{left:-26px}.left .dot{right:-26px}
+.jcard{background:#fff;border:1px solid #bfdbfe;border-radius:20px;padding:22px;box-shadow:0 10px 30px #0077ff14}
+.jcard h3{margin:10px 0 6px}.jcard p{color:#475569;line-height:1.9;margin:0}
+.label{background:#eaf4ff;color:#0077ff;padding:5px 14px;border-radius:20px;font-weight:bold;font-size:13px}
+.ccard{background:#fff;border:1px solid #dbeafe;border-radius:22px;padding:28px 20px;text-align:center;box-shadow:0 10px 30px #0077ff14;transition:.3s}
+.ccard:hover{transform:translateY(-8px)}
+.cicon{width:72px;height:72px;margin:auto;border-radius:50%;color:#fff;font-size:34px;font-weight:bold;display:grid;place-items:center}
+.wa{background:#25d366}.tt{background:#000}.fb{background:#1877f2}
+.ccard b{display:block;background:#eaf4ff;padding:9px;border-radius:10px;margin:16px 0;direction:ltr}
+.ccard a{display:block;color:#fff;font-weight:bold;padding:13px;border-radius:12px}
+footer{text-align:center;padding:24px;color:#475569;border-top:1px solid #e2e8f0}
+@media(max-width:850px){
+nav ul{display:none;position:absolute;top:70px;right:5%;background:#fff;flex-direction:column;padding:20px;border-radius:16px;box-shadow:0 10px 30px #0002}
+nav ul.open{display:flex}.menu{display:block}nav .btn{display:none}
+.hero-grid{flex-direction:column-reverse;text-align:center}
+.hero-text,.photo-box{width:100%}
+.hero-text h1{font-size:64px;text-align:center}.hero-text p{font-size:20px}
+.stat{border:none;padding:0}
+.wa-banner,.cta{flex-direction:column;text-align:center;padding:30px 20px}
+.wa-banner h3{font-size:34px}.center h2{font-size:36px}
+.timeline:before{left:auto;right:25px}.item{width:100%;padding:0 70px 25px 0}
+.right .dot,.left .dot{left:auto;right:0}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="btn" href="https://wa.me/201113943650">✈ تواصل معايا</a>
+  <ul id="links">
+    <li><a class="active" href="#home">الرئيسية</a></li>
+    <li><a href="#projects">المشاريع</a></li>
+    <li><a href="#services">الخدمات</a></li>
+    <li><a href="#journey">رحلتي</a></li>
+    <li><a href="#contact">تواصل معايا</a></li>
+  </ul>
+  <div class="logo"><span class="code">&lt;/&gt;</span> Youssef<br><span>Rajab</span> •</div>
+  <div class="menu" onclick="document.getElementById('links').classList.toggle('open')">☰</div>
+</nav>
+
+<section id="home" class="hero2">
+  <div class="wrap hero-grid">
+    <div class="photo-box">
+      <div class="rings"></div>
+      <img src="your-photo.png" alt="Youssef Rajab">
+      <div class="mini">🖥️<b>تصميم عصري</b><small>أداء سريع</small></div>
+    </div>
+    <div class="hero-text">
+      <span class="ready">✨ جاهز للمشاريع</span>
+      <h1>Youssef <sup>+</sup><br><span>Rajab</span></h1>
+      <p>مطور مواقع وطالب اقتصاد وعلوم سياسية،<br>
+      <b>ومتدرب أمن سيبراني</b><br><span>في الجامعة البريطانية</span></p>
+      <a class="btn" href="#projects">شوف مشاريعي ←</a>
+      <a class="btn white" href="#contact">💬 تواصل معايا</a>
+      <div class="stat"><b>100%</b><small>شغف والتزام</small></div>
+    </div>
+  </div>
+  <div class="tools-bar"><b>أعمل بـ</b>
+    <span>🛡️ Responsive</span><span>▦ UI / UX</span><span>JavaScript</span><span>CSS3</span><span>HTML5</span>
+  </div>
+  <div class="wrap"><div class="wa-banner">
+    <div><h3>عايز موقع زي ده؟<br>كلمني واتساب</h3>
+    <p>خلينا نحول فكرتك إلى موقع حقيقي يمثّلك<br>ويعكس شغلك بشكل احترافي.</p>
+    <a href="https://wa.me/201113943650" target="_blank">💬 كلمني واتساب ←</a></div>
+    <div class="laptop">💻<b>Youssef <span>Rajab</span></b><small>مطور مواقع</small></div>
+  </div></div>
+</section>
+
+<section id="projects"><div class="wrap center">
+  <span class="tag">▦ أعمالي</span>
+  <h2>مشاريعي <span>المختارة</span></h2>
+  <p class="sub">مشاريع أبنيها بشغف لتجربة رقمية مميزة، تجمع بين التصميم العصري والأداء السريع.</p>
+  <div class="grid" style="text-align:right">
+    <div class="card"><div class="browser"><i></i><i></i><i></i><small>student-platform.com</small></div>
+      <img src="platform.jpg"><div class="body">
+      <h3>🎓 منصة طلبة كليتي</h3><small>Student Platform</small><br>
+      <span class="badge purple">قيد التطوير حاليًا ✨</span>
+      <p>شغال حاليًا على منصة لطلبة كلية اقتصاد وعلوم سياسية لمساعدتهم في المحاضرات والملخصات والجداول والمواد في مكان واحد.</p>
+      <div class="tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>UI / UX</span></div>
+      <a class="order" href="#">قيد التنفيذ... ✨</a></div></div>
+    <div class="card"><div class="browser"><i></i><i></i><i></i><small>restaurant-website</small></div>
+      <img src="restaurant.jpg"><div class="body">
+      <h3>🍽️ موقع مطعم</h3><small>Restaurant Website</small><br>
+      <span class="badge orange">موقع مطعم</span>
+      <p>موقع إلكتروني أنيق لمطعم لعرض القائمة والحجز أونلاين مع تجربة تصفح سلسة وسريعة على كل الأجهزة.</p>
+      <div class="tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span></div>
+      <a class="order" href="#">عرض المشروع ←</a></div></div>
+    <div class="card"><div class="browser"><i></i><i></i><i></i><small>noor-app.com</small></div>
+      <img src="noor.jpg"><div class="body">
+      <h3>🕌 تطبيق ديني</h3><small>Religious App</small><br>
+      <span class="badge green">تطبيق ديني</span>
+      <p>تطبيق ديني بسيط وسهل الاستخدام يجمع الأذكار والأدعية والقرآن الكريم ومواقيت الصلاة في مكان واحد.</p>
+      <div class="tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>UI / UX</span></div>
+      <a class="order" href="#">عرض المشروع ←</a></div></div>
+  </div>
+  <div class="cta"><div><h3>وجاهز للمشاريع</h3>
+    <p>لو عندك فكرة أو مشروع، خلينا نحولها إلى موقع حقيقي بسرعة واحترافية.</p></div>
+    <a href="#contact">تواصل معايا ✈</a></div>
+</div></section>
+
+<section><div class="wrap center">
+  <span class="tag">؟ الأسئلة الشائعة</span>
+  <h2>أسئلة <span>بتتسأل كتير</span></h2>
+  <p class="sub">إجابات سريعة على أكثر الأسئلة اللي بتوصلني.</p>
+  <div style="margin-top:30px">
+    <div class="faq-item active"><button>بتعمل مواقع من نوع إيه؟ <i>−</i></button>
+    <div class="answer"><p>بعمل مواقع شركات، متاجر إلكترونية، منصات، وصفحات هبوط (Landing Pages) — كلها بتصميم عصري، سريعة، ومتجاوبة مع كل الشاشات.</p></div></div>
+    <div class="faq-item"><button>كام يوم بياخد الموقع؟ <i>+</i></button>
+    <div class="answer"><p>صفحة الهبوط بتخلص في 2 لـ 3 أيام، وموقع الشركات من 5 لـ 7 أيام، والمتاجر والمنصات على حسب المطلوب فيها.</p></div></div>
+    <div class="faq-item"><button>إيه التقنيات اللي بتستخدمها؟ <i>+</i></button>
+    <div class="answer"><p>بستخدم HTML و CSS و JavaScript و React، وبختار التقنية المناسبة لكل مشروع عشان الموقع يكون سريع وآمن.</p></div></div>
+    <div class="faq-item"><button>هل الموقع بيكون متجاوب مع الموبايل؟ <i>+</i></button>
+    <div class="answer"><p>أيوه طبعًا، كل المواقع اللي بعملها متجاوبة 100% على الموبايل والتابلت والكمبيوتر.</p></div></div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <span class="tag">⚙️ خدماتي</span>
+  <h2 style="font-size:56px;margin:15px 0 5px">خدمات <span style="color:#0077ff">تصنع الفرق</span></h2>
+  <p class="sub">من الفكرة إلى الإطلاق، أبني لك موقعًا سريعًا ومتجاوبًا وآمنًا بتصميم عصري وتجربة استخدام مريحة.</p>
+  <div class="grid">
+    <div class="card"><div class="body"><div class="icon">💻</div>
+      <h3 style="margin-top:16px">بناء مواقع شخصية وشركات</h3>
+      <p>مواقع تعريفية احترافية لعرض خدماتك وهويتك وبناء ثقة أكبر مع عملائك.</p>
+      <ul><li>تصميم عصري يعكس هويتك</li><li>صفحات سريعة ومتجاوبة</li><li>لوحة تحكم سهلة</li></ul>
+      <a class="order" href="https://wa.me/201113943650?text=عايز%20موقع%20شخصي%20أو%20شركة">اطلب الخدمة ←</a></div></div>
+    <div class="card"><div class="body"><div class="icon">🎓</div>
+      <h3 style="margin-top:16px">منصات تعليمية</h3>
+      <p>منصات تعليمية متكاملة لإدارة الكورسات والطلاب والمحتوى التعليمي.</p>
+      <ul><li>نظام كورسات ووحدات ودروس</li><li>حسابات للطلاب والمعلمين</li><li>اختبارات ومتابعة تقدم</li></ul>
+      <a class="order" href="https://wa.me/201113943650?text=عايز%20منصة%20تعليمية">اطلب الخدمة ←</a></div></div>
+    <div class="card"><div class="body"><div class="icon">🍽️</div>
+      <h3 style="margin-top:16px">مواقع مطاعم</h3>
+      <p>مواقع مطاعم بمنيو تفاعلي ونظام طلب أونلاين يسهل على عملائك الطلب في أي وقت.</p>
+      <ul><li>منيو مصور وجذاب</li><li>طلب أونلاين (أوردر)</li><li>صور وأصناف منظمة</li></ul>
+      <a class="order" href="https://wa.me/201113943650?text=عايز%20موقع%20مطعم">اطلب الخدمة ←</a></div></div>
+    <div class="card"><div class="body"><div class="icon">&lt;/&gt;</div>
+      <h3 style="margin-top:16px">تطوير وتحسين مواقع موجودة</h3>
+      <p>تطوير موقعك الحالي وتحسين سرعته وأدائه وتجربة الاستخدام للوصول لأفضل نتيجة.</p>
+      <ul><li>تحسين السرعة والأداء</li><li>تعديل التصميم والتجربة</li><li>إصلاح الأخطاء والتحديثات</li></ul>
+      <a class="order" href="https://wa.me/201113943650?text=عايز%20أطوّر%20موقعي">اطلب الخدمة ←</a></div></div>
+  </div>
+  <div class="cta"><span class="ready">● جاهز للمشاريع</span>
+    <div><h3>عندك فكرة لموقع؟</h3><p>لنحوّلها إلى موقع حقيقي يخدم أهدافك.</p></div>
+    <a href="https://wa.me/201113943650">✈ اطلب موقعك</a></div>
+</div></section>
+
+<section id="journey"><div class="wrap center">
+  <span class="ready">🛤️ مسيرتي خطوة بخطوة</span>
+  <h2>رحلتي</h2>
+  <p class="sub">من طالب <b style="color:#0077ff">اقتصاد وعلوم سياسية</b>... إلى <b style="color:#0077ff">مطور مواقع</b>
+  ومتدرب <b style="color:#0077ff">أمن سيبراني</b>. هذه قصتي، وما زال القادم أجمل.</p>
+  <div class="timeline">
+    <div class="item right"><span class="dot">🎓</span><div class="jcard">
+      <small class="label">البداية</small><h3>🎓 طالب اقتصاد وعلوم سياسية</h3>
+      <p>بدأت رحلتي في جامعة القاهرة، حيث أدرس الاقتصاد والعلوم السياسية وأطوّر مهاراتي في التفكير والتحليل.</p></div></div>
+    <div class="item left"><span class="dot">&lt;/&gt;</span><div class="jcard">
+      <small class="label">تعلم جديد</small><h3>بدأت أتعلم بناء المواقع</h3>
+      <p>اكتشفت شغفي بعالم الويب وبدأت بتعلم HTML و CSS و JavaScript لبناء مواقع عصرية ومتجاوبة.</p>
+      <div class="tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div></div></div>
+    <div class="item right"><span class="dot">🕌</span><div class="jcard">
+      <small class="label">مشروع 01</small><h3>عملت تطبيق ديني</h3>
+      <p>طوّرت تطبيق ديني بسيط وسهل الاستخدام لمساعدة المستخدمين في الوصول إلى الأذكار والمواقيت والقرآن الكريم.</p>
+      <div class="tech"><span>تطبيق ديني</span><span>واجهة سهلة</span><span>تجربة مستخدم</span></div></div></div>
+    <div class="item left"><span class="dot">🍽️</span><div class="jcard">
+      <small class="label">مشروع 02</small><h3>عملت موقع مطعم</h3>
+      <p>صممت وطوّرت موقع مطعم كامل مع عرض المنيو والحجز وتجربة تصفح سريعة ومريحة على جميع الأجهزة.</p>
+      <div class="tech"><span>موقع مطعم</span><span>Responsive</span><span>UI / UX</span></div></div></div>
+    <div class="item right"><span class="dot">👥</span><div class="jcard">
+      <small class="label">قيد التنفيذ الآن</small><h3>حاليًا شغال على منصة لطلبة كليتي</h3>
+      <p>أعمل حاليًا على منصة رقمية لخدمة طلبة كليتي في تنظيم المحاضرات والملفات والموارد والتواصل بشكل أسهل.</p></div></div>
+    <div class="item left"><span class="dot">🛡️</span><div class="jcard">
+      <small class="label">تدريب عملي</small><h3>متدرب أمن سيبراني في الجامعة البريطانية</h3>
+      <p>أتدرب حاليًا على أساسيات الأمن السيبراني وحماية الأنظمة والشبكات ضمن برنامج تدريبي في الجامعة البريطانية.</p>
+      <div class="tech"><span>Cyber Security</span><span>تدريب</span><span>الجامعة البريطانية</span></div></div></div>
+  </div>
+  <div class="cta"><div><h3>🚀 لسه رحلتي في البداية...</h3>
+    <p>وكل خطوة أقوم بها تقربني أكثر من هدفي، وأنا جاهز للمشاريع الجديدة.</p></div>
+    <a href="#contact">💬 تواصل معايا</a></div>
+</div></section>
+
+<section id="contact"><div class="wrap center">
+  <span class="ready">● جاهز للمشاريع</span>
+  <h2>جاهز للمشاريع<br>وعايز <span>موقع زي ده؟</span></h2>
+  <p class="sub">خلينا نتكلم عن فكرتك، وهساعدك نبني موقع عصري سريع ومتجاوب يعكس طموحك.</p>
+  <div class="grid">
+    <div class="ccard"><div class="cicon wa">💬</div>
+      <h3>واتساب</h3><small>راسلني مباشرة</small><b>01113943650</b>
+      <a style="background:#22c55e" href="https://wa.me/201113943650" target="_blank">ابدأ المحادثة ←</a></div>
+    <div class="ccard"><div class="cicon tt">♪</div>
+      <h3>تيك توك</h3><small>تابعني وشاهد أعمالي</small><b>user125455213244</b>
+      <a style="background:#000" href="https://www.tiktok.com/@user125455213244" target="_blank">تابعني الآن ←</a></div>
+    <div class="ccard"><div class="cicon fb">f</div>
+      <h3>فيس بوك</h3><small>تابعني على صفحتي</small><b>Youssef Rajab</b>
+      <a style="background:#0077ff" href="https://www.facebook.com/share/1CwWycwEWj/" target="_blank">زيارة الصفحة ←</a></div>
+  </div>
+  <div class="cta"><div><h3>عندك فكرة مشروع؟</h3>
+    <p>أنا جاهز أبدأ معاك دلوقتي ونحولها لموقع حقيقي.</p></div>
+    <a href="https://wa.me/201113943650">لنبدأ العمل ←</a></div>
+</div></section>
+
+<footer>© 2026 Youssef Rajab — جميع الحقوق محفوظة</footer>
+
+<script>
+document.querySelectorAll('.faq-item button').forEach(btn=>{
+  btn.onclick=()=>{
+    const item=btn.parentElement, was=item.classList.contains('active');
+    document.querySelectorAll('.faq-item').forEach(i=>{
+      i.classList.remove('active');i.querySelector('i').textContent='+';
+    });
+    if(!was){item.classList.add('active');btn.querySelector('i').textContent='−';}
+  }
+});
+document.querySelectorAll('nav ul a').forEach(a=>{
+  a.onclick=()=>{
+    document.querySelectorAll('nav ul a').forEach(x=>x.classList.remove('active'));
+    a.classList.add('active');
+    document.getElementById('links').classList.remove('open');
+  }
+});
+</script>
+</body>
+</html>
